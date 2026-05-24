@@ -250,8 +250,10 @@ textarea {
   position: absolute;
   inset: 1rem;
   border-radius: 1rem;
-  background: rgba(7, 10, 18, 0.72);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  /* make preview background transparent to remove dark overlay */
+  background: transparent;
+  /* soften or remove border so preview feels lighter */
+  border: 1px solid rgba(255, 255, 255, 0.06);
   overflow: hidden;
 }
 
