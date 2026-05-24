@@ -152,59 +152,10 @@ function ProjectPreview({ palette, image }: { palette: string; image?: string })
           <span className="window-dot bg-[#ff5f56]" />
           <span className="window-dot bg-[#ffbd2e]" />
           <span className="window-dot bg-[#27c93f]" />
-          {/* 'Live UI Preview' label removed for a cleaner look */}
         </div>
 
-        <div className="grid h-[calc(100%-3.25rem)] gap-3 p-4 sm:grid-cols-[1.25fr_0.85fr]">
-          <div className="rounded-2xl border border-white/10 bg-white/6 p-4 backdrop-blur-sm">
-            <div className="mb-4 flex items-center justify-between">
-              <div>
-                <div className="text-[0.7rem] uppercase tracking-[0.28em] text-white/50">
-                  Dashboard
-                </div>
-                <div className="mt-1 text-xl font-bold text-white">Analytics in motion</div>
-              </div>
-              <div className="rounded-full border border-white/10 px-3 py-1 text-[0.68rem] text-white/70">
-                98% uptime
-              </div>
-            </div>
-
-            <div className="grid grid-cols-3 gap-3">
-              <div className="rounded-2xl bg-white/8 p-3">
-                <div className="text-[0.68rem] text-white/55">Users</div>
-                <div className="mt-2 text-2xl font-bold text-white">12.8k</div>
-              </div>
-              <div className="rounded-2xl bg-white/8 p-3">
-                <div className="text-[0.68rem] text-white/55">Revenue</div>
-                <div className="mt-2 text-2xl font-bold text-white">$41k</div>
-              </div>
-              <div className="rounded-2xl bg-white/8 p-3">
-                <div className="text-[0.68rem] text-white/55">Growth</div>
-                <div className="mt-2 text-2xl font-bold text-white">+24%</div>
-              </div>
-            </div>
-          </div>
-
-          <div className="rounded-2xl border border-white/10 bg-black/20 p-4 backdrop-blur-sm">
-            <div className="text-[0.7rem] uppercase tracking-[0.28em] text-white/50">Workflow</div>
-            <div className="mt-4 space-y-3">
-              {['Design', 'Build', 'Test', 'Deploy'].map((step, index) => (
-                <div
-                  key={step}
-                  className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/5 px-3 py-3"
-                >
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white/10 text-sm font-bold text-white/80">
-                    {index + 1}
-                  </span>
-                  <div>
-                    <div className="font-semibold text-white">{step}</div>
-                    <div className="text-sm text-white/55">Iterative, high-impact delivery</div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
+        {/* Simplified preview: image or gradient only (analytics UI removed) */}
+        <div className="h-[calc(100%-3.25rem)]" />
       </div>
     </div>
   )
@@ -343,7 +294,7 @@ function App() {
                   <img
                     src={heroImg}
                     alt="Portrait of Armando B. Sagayoc Jr."
-                    className="h-[22rem] w-full object-cover"
+                    className="w-full h-56 sm:h-72 md:h-96 object-cover"
                   />
                 </div>
               </div>
