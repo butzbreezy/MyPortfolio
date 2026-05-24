@@ -294,7 +294,7 @@ function App() {
                   <img
                     src={heroImg}
                     alt="Portrait of Armando B. Sagayoc Jr."
-                    className="w-full h-56 sm:h-72 md:h-96 object-cover"
+                    className="hero-photo"
                   />
                 </div>
               </div>
